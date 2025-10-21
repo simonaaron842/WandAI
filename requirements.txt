@@ -1,0 +1,4 @@
+ # Core dependencies for multi_agent_solver.py
+ pandas>=2.2.2
+ matplotlib>=3.9.0
+
