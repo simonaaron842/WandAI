@@ -2,7 +2,7 @@
 
 A small, production‑style prototype that turns a plain‑English business request into a structured, multi‑agent workflow. The system plans the work, executes specialized agents, shares context between them, and aggregates results with visible progress updates.
 
-The default example analyzes financial trends over a recent period and generates an executive summary plus a chart.
+The example analyzes financial trends over a recent period and generates an executive summary plus a chart.
 
 ---
 
